@@ -1,0 +1,6 @@
+venv/
+bot_profile/
+__pycache__/
+*.png
+.DS_Store
+user_data/
